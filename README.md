@@ -6,11 +6,11 @@ A beautiful, cross-platform counter application built with Flutter, featuring us
 
 <img width="269" height="535" alt="Screenshot 2025-10-10 at 10 14 14 AM" src="https://github.com/user-attachments/assets/6c2cfb13-ef60-4cf6-be8f-d6bdc37f5016" />
 
-<img width="268" height="519" alt="Screenshot 2025-10-10 at 10 14 39 AM" src="https://github.com/user-attachments/assets/16a22c64-6f71-4f4a-a2ec-177abd74c288" />
+<img width="269" height="535" alt="Screenshot 2025-10-10 at 10 14 39 AM" src="https://github.com/user-attachments/assets/16a22c64-6f71-4f4a-a2ec-177abd74c288" />
 
-<img width="270" height="516" alt="Screenshot 2025-10-10 at 10 15 02 AM" src="https://github.com/user-attachments/assets/f9118003-dbc5-4a75-8acc-9c708d562f07" />
+<img width="269" height="535" alt="Screenshot 2025-10-10 at 10 15 02 AM" src="https://github.com/user-attachments/assets/f9118003-dbc5-4a75-8acc-9c708d562f07" />
 
-<img width="265" height="520" alt="Screenshot 2025-10-10 at 10 16 11 AM" src="https://github.com/user-attachments/assets/894028b5-e956-4972-8be9-804eae01fc19" />
+<img width="269" height="535" alt="Screenshot 2025-10-10 at 10 16 11 AM" src="https://github.com/user-attachments/assets/894028b5-e956-4972-8be9-804eae01fc19" />
 
 ### Welcome Screen
 The app greets users with an elegant welcome screen featuring a shield icon and gradient purple background.
